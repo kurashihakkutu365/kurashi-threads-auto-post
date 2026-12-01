@@ -30,7 +30,7 @@ jobs:
       - run: npm ci --ignore-scripts
       - run: npm run backup
       - run: npm run restore-check
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: monthly-encrypted-database-backup
           path: var/backups/state.encrypted.json
